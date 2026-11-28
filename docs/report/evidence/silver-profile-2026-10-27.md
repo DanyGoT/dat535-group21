@@ -1,7 +1,7 @@
 # Where a Silver day goes (2026-10-27)
 
 One full prod Entur Silver run for operating day 2026-10-27, profiled on 2026-11-26 during the
-Silver rebuild. [`silver_profile.py`](silver_profile.py) read the Spark status API every 30 s
+Silver rebuild. `silver_profile.py` read the Spark status API every 30 s
 (read-only, no Spark job of its own) and its `summary` mode gives the
 [record](silver-profile-2026-10-27.json). Spark 3.5.0, `local[4]`, 4 GB driver, 32 shuffle
 partitions, as every nightly run. The run took 68 min and decoded one new UTC day

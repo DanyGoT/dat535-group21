@@ -36,7 +36,7 @@ Medians over 2026-10-26 to 11-19, by Oslo hour (UTC+1), in GB:
 
 ## What makes the peak
 
-[`rush_hour.py`](rush_hour.py) produced [`rush-hour-2026-11-12.json`](rush-hour-2026-11-12.json)
+`rush_hour.py` produced [`rush-hour-2026-11-12.json`](rush-hour-2026-11-12.json)
 (Thursday) and [`rush-hour-2026-11-15.json`](rush-hour-2026-11-15.json) (Sunday) on 2026-11-20,
 in 6 and 3 minutes on one core. Selected Oslo hours of the Thursday:
 

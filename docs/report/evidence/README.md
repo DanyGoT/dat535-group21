@@ -11,6 +11,9 @@ The November 2026 scheduled prod records and Silver quality report reflect the c
 Entur Silver and schema-1 DATEX Silver code. Earlier October records are kept as historical
 before/after evidence (schema 1, prior to operating-date derivation and implausible-delay flags).
 
+The one-off scripts that produced the measurements below are on the
+[`experiments/evidence`](https://github.com/DanyGoT/dat535-group21/tree/experiments/evidence/docs/report/evidence) branch. Main keeps only their records.
+
 ## Scheduled prod runs and Silver quality, 2026-11
 
 Extracted from scheduled GitHub Actions prod artifacts (`prod-bronze-runs-143`,
@@ -33,7 +36,7 @@ Collected on 2026-11-26 from every Entur Bronze run record on the VM.
 
 ## Transfer join, 2026-11-23
 
-Run on 2026-11-26 with [`transfer_pairs.py`](transfer_pairs.py) against a copy of prod Silver.
+Run on 2026-11-26 with `transfer_pairs.py` against a copy of prod Silver.
 
 | File | Shows |
 | ---- | ----- |
@@ -41,7 +44,7 @@ Run on 2026-11-26 with [`transfer_pairs.py`](transfer_pairs.py) against a copy o
 
 ## The final state of a call, 2026-11-24
 
-Run on 2026-11-26 with [`latest_benchmark.py`](latest_benchmark.py) against a copy of one decoded
+Run on 2026-11-26 with `latest_benchmark.py` against a copy of one decoded
 prod ET day, on a laptop with Silver's Spark settings (local[4], 4 GB driver, 32 partitions).
 
 | File | Shows |
@@ -50,7 +53,7 @@ prod ET day, on a laptop with Silver's Spark settings (local[4], 4 GB driver, 32
 
 ## Where a Silver day goes, 2026-10-27
 
-Profiled on 2026-11-26 with [`silver_profile.py`](silver_profile.py), from the Spark status API
+Profiled on 2026-11-26 with `silver_profile.py`, from the Spark status API
 of the rebuild's run for that day.
 
 | File | Shows |
@@ -59,7 +62,7 @@ of the rebuild's run for that day.
 
 ## What Silver's ET window misses, 2026-11-24
 
-Run on 2026-11-26 with [`late_data.py`](late_data.py) against the same decoded day.
+Run on 2026-11-26 with `late_data.py` against the same decoded day.
 
 | File | Shows |
 | ---- | ----- |
@@ -67,7 +70,7 @@ Run on 2026-11-26 with [`late_data.py`](late_data.py) against the same decoded d
 
 ## Rush-hour ingest, 2026-11-12 and 15
 
-Run on 2026-11-20 with [`rush_hour.py`](rush_hour.py) against prod Bronze and Silver, plus the
+Run on 2026-11-20 with `rush_hour.py` against prod Bronze and Silver, plus the
 panel's Prometheus history. Read-only, outside the pipeline.
 
 | File | Shows |
