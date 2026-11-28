@@ -39,10 +39,10 @@ collectors, the monitor and the nightly workflow have been stopped since then, a
 [`deploy.sh`](collector/deploy.sh) on the VM starts the collectors again, and
 `gh workflow enable dat535-prod.yml` the nightly runs.
 
-Gold publishes seven reconciled, additive tables every night after Entur Silver. Earlier schema-2
-validation runs (2026-11-05, 08 and 09) showed connections holding 77 % of the time nationally
-with 2 spare minutes, and departures near congested road sections running late 10 percentage
-points more often than near free-flowing ones in the same mode and hour. Predictive ML
+Gold publishes seven reconciled, additive tables every night after Entur Silver. Over all 32 Gold
+days, 2026-10-26 to 11-26, connections held 76 % of the time nationally with 2 spare minutes,
+and departures near congested road sections ran late 8.8 percentage points more often than near
+free-flowing ones in the same mode and hour. Predictive ML
 (departure-risk modelling) and external coastal weather (Frost) are intentionally out of scope
 for this project; see [`docs/pipeline/gold.md`](docs/pipeline/gold.md).
 

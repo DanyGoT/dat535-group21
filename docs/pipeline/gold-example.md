@@ -279,30 +279,20 @@ and mismatched lineage.
 
 ## Validated
 
-These are schema-2 runs from before `line_stop_delays`, `segment_delay` and `countdown_accuracy`;
-the dashboard builder needs schema-4 runs, so the three days must be rerun.
+Every operating day with Entur Silver, 2026-10-26 to 11-26, was rebuilt with schema 4 on
+2026-11-28 after collection stopped ([record](../report/evidence/gold-2026-10-26-to-11-26.md)).
+All 32 days are `complete, ready=true`, and each took 61–123 s. The three days before DATEX
+Silver existed, 10-26 to 28, skipped `departure_conditions`. A weekday writes about 1.95 M
+line-stop rows, 1.77 M transfer rows, 0.96 M segment rows and 0.41 M stop rows, 68 MB in all.
 
-Run on 2026-11-11 against prod Silver, writing to a separate output root. All three days had
-both sources `complete, ready=true`. They are the only days where both exist: DATEX Silver is
-missing for 11-06 and 11-07.
+Over the 32 days, nationally, a connection held 51 % of the time with no spare minute, 76 %
+with 2, 83 % with 3 and 91 % with 5. Matched on mode and hour, departures near congested
+sections were late 8.8 percentage points more often than near free-flowing ones. Heavy
+precipitation added 4.3 points, incidents 3.4 and roadworks 2.2. Freezing surfaces went with
+1.7 points *fewer* late departures over the first three road days and 2.2 points more over 29,
+so a difference that small says little. A minute before a vehicle left, the time shown was within
+a minute of its actual departure 89 % of the time, ten minutes before 50 %.
 
-| Operating day | Gold run | Timed departures | Late | Observed connections | Elapsed | Peak RSS |
-| ------------- | -------- | ---------------: | ---: | -------------------: | ------: | -------: |
-| 2026-11-05 Thu | [`local-20261111T192137Z-e426fdeb`](../report/evidence/gold-2026-11-05.json) | 1,624,438 | 37.5 % | 4,008,473 | 69 s | 2.94 GiB |
-| 2026-11-08 Sun | [`local-20261111T192251Z-e4cf5972`](../report/evidence/gold-2026-11-08.json) | 600,491 | 22.7 % | 1,197,122 | 46 s | 2.48 GiB |
-| 2026-11-09 Mon | [`local-20261111T192339Z-428817a6`](../report/evidence/gold-2026-11-09.json) | 1,627,100 | 34.4 % | 4,005,340 | 69 s | 2.88 GiB |
-
-A weekday writes about 1.78 M transfer rows (21 MB), 406 k stop rows (7 MB), 4 k scorecard rows
-and 2.5 k condition rows.
-
-Over the three days, nationally, a connection held 52 % of the time with no spare minute, 77 %
-with 2, 84 % with 3 and 92 % with 5. Matched on mode and hour, departures near congested
-sections were late 10.0 percentage points more often than near free-flowing ones. Heavy
-precipitation added 1.1 points, roadworks 2.0 and incidents 2.1. Freezing surfaces went with
-1.7 points *fewer* late departures, which more likely reflects where and when it freezes than an
-effect of frost. The [dashboard screenshots](../report/evidence/README.md#gold-with-road-data-2026-11-05-08-and-09)
-show these views.
-
-Earlier schema-1 runs of the scorecard alone, 2026-10-26 (sample) and 2026-10-29, remain in the
-[evidence](../report/evidence/README.md#complete-day-2026-10-29) as history. They predate the
-implausible-delay exclusion and the current job.
+Earlier runs remain in the [evidence](../report/evidence/README.md#gold-with-road-data-2026-11-05-08-and-09)
+as history: schema-2 runs of 2026-11-05, 08 and 09, and schema-1 runs of the scorecard alone,
+2026-10-26 (sample) and 2026-10-29, from before the implausible-delay exclusion.

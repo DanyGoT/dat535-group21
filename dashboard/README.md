@@ -26,8 +26,8 @@ for a chosen subset.
 
 It needs pandas and pyarrow from `~/spark-env`, no Spark. It holds the Spark lock anyway, so no
 Gold rerun replaces tables mid-build and no Spark job competes for memory: three days took 170 s
-and peaked at 2.1 GiB RSS. `dist/` (about 55 MB, 9 MB gzipped) is
-generated and not tracked in git.
+and peaked at 2.1 GiB RSS, and all 32 days took 30 minutes. `dist/` (309 MB for 32 days, 54 MB
+gzipped) is generated and not tracked in git.
 
 ## View
 
