@@ -581,11 +581,12 @@ Silver's rows, the map and conditions tables must split exactly the scorecard's 
 late departures, the line delays must hold the same timed departures and cancellations, and no
 countdown lead time may hold more predictions than there are timed departures.
 
-On 2026-11-05, 08 and 09 ([run records](evidence/README.md#gold-with-road-data-2026-11-05-08-and-09)),
-each day took 46–69 s and at most 2.94 GiB RSS. Nationally, a connection held 52 % of the time
-with no spare minute and 84 % with three. Matched on mode and hour, departures near congested
-road sections were late 10.0 points more often than near free-flowing ones; heavy precipitation
-added 1.1 and incidents 2.1. Proximity is not causation.
+Over all 32 days, 2026-10-26 to 11-26 ([run record](evidence/gold-2026-10-26-to-11-26.md)),
+each day took 61–123 s. Nationally, a connection held 51 % of the time with no spare minute and
+83 % with three. Matched on mode and hour, departures near congested road sections were late
+8.8 points more often than near free-flowing ones. Heavy precipitation added 4.3 and incidents
+3.4. Proximity is not causation. A minute before a vehicle left, the time shown was within a
+minute of its actual departure 89 % of the time, ten minutes before 50 %.
 
 ![Transfer explorer at Lysaker stasjon](evidence/gold-dashboard-2026-11-transfers.png)
 

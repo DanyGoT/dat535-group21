@@ -79,9 +79,16 @@ panel's Prometheus history. Read-only, outside the pipeline.
 | [`rush-hour-2026-11-12.json`](rush-hour-2026-11-12.json), [`-15`](rush-hour-2026-11-15.json) | Per hour and codespace: ET messages, journey restatements, calls, bytes, planned journeys; vehicle reports |
 | [`rush-hour-panel-2026-10-16-to-11-19.json`](rush-hour-panel-2026-10-16-to-11-19.json) | Uncompressed bytes landed per hour and feed, from Prometheus |
 
+## Gold over every Silver day, 2026-10-26 to 11-26
+
+| File | Shows |
+| ---- | ----- |
+| [`gold-2026-10-26-to-11-26.md`](gold-2026-10-26-to-11-26.md) | The schema-4 rebuild of all 32 days: run IDs, totals and runtimes per day, and the late shares, connection holds, road-condition differences and countdown accuracy in the report |
+| [`gold-dashboard-2026-11-countdown.png`](gold-dashboard-2026-11-countdown.png) | The countdown view over the 32 days |
+
 ## Gold with road data, 2026-11-05, 08 and 09
 
-Run on 2026-11-11 with the current [`gold.py`](../../../pipeline/gold.py) against prod Silver
+Run on 2026-11-11 with schema-2 [`gold.py`](../../../pipeline/gold.py) against prod Silver
 (Entur schema 2 and DATEX, all `complete, ready=true`), written to a separate output root.
 
 | File | Shows |
