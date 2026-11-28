@@ -1,5 +1,5 @@
 {
-  "include": ["collector", "pipeline", "notebooks"],
+  "include": ["collector", "pipeline"],
   "exclude": ["labs", "**/__pycache__", "**/*.sync-conflict-*"],
   "extraPaths": ["collector", "pipeline"],
   "pythonVersion": "3.11",
