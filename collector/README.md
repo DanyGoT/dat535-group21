@@ -59,14 +59,11 @@ journalctl --user -u dat535-receiver -f              # or -vehicles, -datex
 systemctl --user restart dat535-datex                # after editing collector.env
 systemctl --user list-timers 'dat535-*'
 journalctl --user -u dat535-static
-DAT535_LANDING_DIR=/data/dat535/landing python3 ~/dat535-collector/peek.py et
 du -sh /data/dat535/{landing/*,dev,prod}
 ```
 
-[peek.py](peek.py) skips heartbeats and prints an ET journey or SX situation as XML, or vehicles
-as JSON. It supplements sparse open hours with recent closed files. `--file <hour=HH.jsonl.gz>`
-reads from the start. Open-hour sampling uses random offsets. Set landing explicitly because
-shells do not inherit unit environments.
+A read-only landing explorer, `peek.py` with a notebook, is on the
+[`examples/landing-peek`](https://github.com/DanyGoT/dat535-group21/tree/examples/landing-peek) branch.
 
 For the status page without the public tunnel, from the UiS network:
 
