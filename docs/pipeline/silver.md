@@ -161,7 +161,7 @@ This covers pre-midnight reports, overnight services and following-day replay.
 SX and vehicles read only UTC `D`. Updates received outside ET's window remain excluded on reruns.
 
 What the window misses was measured on UTC day 2026-11-24
-([record](../report/evidence/late-data-2026-11-24.json), [`late_data.py`](../report/evidence/late_data.py)).
+([record](../report/evidence/late-data-2026-11-24.json), `late_data.py`).
 Of its 140.1 M call versions, 99.1 % belong to operating day 24 Nov, 0.8 % to the 25th and
 0.09 % to the 23rd. Only 15,840 (0.011 %) belong to a day whose window does not read this UTC
 day. None of them is late: all are announcements for 26 Nov to 1 Dec, with no actual time. A
