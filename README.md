@@ -27,12 +27,17 @@ grading basis is [`PROJECT.md`](PROJECT.md).
 
 | Part | What it does | Runs | Code |
 | ---- | ------------ | ---- | ---- |
-| Collection | Stores every message unchanged in hourly files | always on, first feed since 2026-10-15 | [`collector/`](collector/) |
+| Collection | Stores every message unchanged in hourly files | 2026-10-15 to 2026-11-28 | [`collector/`](collector/) |
 | Bronze | Loads each message as one Parquet row, with evidence of where it came from | every night | [`bronze.py`](pipeline/bronze.py), [`bronze_datex.py`](pipeline/bronze_datex.py) |
 | Silver | Builds trusted tables with a stated grain, keys and quality flags | every night | [`silver.py`](pipeline/silver.py), [`silver_datex.py`](pipeline/silver_datex.py) |
 | Gold | Per day: line scorecard, stops, transfers, line-stop delays, segment delay change, road conditions, countdown accuracy | every night | [`gold.py`](pipeline/gold.py) |
 | Dashboard | Static site over ready Gold days: stop map, transfers, delay segments, road conditions and countdown | by hand (`--all-ready`) | [`dashboard/`](dashboard/) |
 | Monitoring | Status page, push alerts, Prometheus and Grafana | always on | [`monitor.py`](collector/monitor.py) |
+
+Collection ended on 2026-11-28 at 13:34 UTC, once the report's data was complete. The
+collectors, the monitor and the nightly workflow have been stopped since then, and the code is unchanged.
+[`deploy.sh`](collector/deploy.sh) on the VM starts the collectors again, and
+`gh workflow enable dat535-prod.yml` the nightly runs.
 
 Gold publishes seven reconciled, additive tables every night after Entur Silver. Earlier schema-2
 validation runs (2026-11-05, 08 and 09) showed connections holding 77 % of the time nationally
