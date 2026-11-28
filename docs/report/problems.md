@@ -105,7 +105,9 @@ Entry template:
 - **Cause:** The cleanup order removes caches older than three days, but nobody did during a
   rebuild that adds one each step.
 - **Fix:** Deleted by hand all 79 cache folders of 10-25…11-16 and 11-20…23 (52 GB), keeping the
-  days the next reruns read. `/data` had 128 GB free. Silver 11-18 is rerun by hand.
+  days the next reruns read. `/data` had 128 GB free. Silver 11-18 was rerun by hand on 2026-11-28 and wrote the same
+  1,868,135 stop calls. Before collection stopped that day, the caches of 11-17…19 and 11-24…25
+  (18 GB) went too.
 - **Trade-off:** A rerun of another day decodes its three UTC days again, about 32 min each.
 - **Lesson:** Free space must cover the largest step's spill, not the daily growth. The
   collectors share the volume, so a full disk costs raw data as well as a batch run.

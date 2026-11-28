@@ -11,6 +11,10 @@ The [production workflow](../.github/workflows/dat535-prod.yml) calls [deploy.sh
 after approval and tests on pushes to `main`. It installs systemd **user** units under
 `~/.config/systemd/user` and copies `collector/` to `~/dat535-collector`.
 
+Collection stopped on 2026-11-28 at 13:34 UTC. The receiver, vehicle and DATEX services and the
+monitor and static timers are disabled (`systemctl --user disable --now`). The tunnel, status
+page, exporter, Prometheus and Grafana still run. `deploy.sh` enables and starts everything again.
+
 | Unit | Purpose | Restart cost |
 | ---- | ------- | ------------ |
 | `dat535-receiver` | [SIRI ET/SX receiver](receiver.py) | Gap, re-subscription and full resend |
